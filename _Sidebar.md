@@ -1,1 +1,2 @@
 [How To Start Every Project](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki)
+[Changing Your Remote URL](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/Changing-the-Remote-URL-of-your-Local-Repository)
