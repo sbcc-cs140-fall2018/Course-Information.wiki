@@ -1,1 +1,1 @@
-Boo
+[How To Start Every Project](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki)
