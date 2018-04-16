@@ -10,6 +10,8 @@ Next click the entry, `origin`, and then press the edit icon. It looks like a pe
 
 ![Define Remote](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/define_remote.png)
 
+Paste the URL you copied from your project and click OK. Click OK again and you should have properly updated your remote URL.
+
 ## In a terminal
 
 In a terminal issue the following command in any directory of the project. The first command sets the URL of the remote. The second command merely prints out the result of the previous command, and, while informative, is not required.
