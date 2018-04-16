@@ -2,7 +2,7 @@
 
 Go to your GitHub account and navigate to the project your are working on. 
 
-1. Select "Clone or Download" 
+1. Select "Clone or download" 
 2. Click the clipboard icon
 
 The image below should be helpful:
@@ -11,7 +11,7 @@ The image below should be helpful:
 
 ## In CLion
 
-In CLion, go to VCS -> Git -> Remotes... and you should see the following screen:
+In CLion, go to `VCS -> Git -> Remotes...` and you should see the following screen:
 
 ![Remote URL before changing](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/remotes_before_changing.png)
 
