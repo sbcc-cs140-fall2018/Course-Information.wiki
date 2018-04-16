@@ -4,7 +4,7 @@
 
 In CLion, go to VCS -> Git -> Remotes... and you should see the following screen:
 
-![Remote URL before changing](https://www.dropbox.com/s/lojod76ghyzl626/commit-git.png?dl=1)
+![Remote URL before changing](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/remotes_before_changing.png)
 
 ## In a terminal
 
