@@ -1,8 +1,8 @@
-# How to Start Every Project in this Class
+## How to Start Every Project in this Class
 
 ### Purpose of This Document
 
-This document will show you how to start every exercise or lab in this course.
+This document will show you how to start every exercise for this course.
 
 ### Fork the Project on GitHub
 
