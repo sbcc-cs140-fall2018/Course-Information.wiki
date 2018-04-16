@@ -1,4 +1,13 @@
-# Changing the Remote of you local repository
+## Get the URL of Your Repository
+
+Go to your GitHub account and navigate to the project your are working on. 
+
+1. Select "Clone or Download" 
+2. Click the clipboard icon
+
+The image below should be helpful:
+
+![Your GitHub Repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/your_github_repository.png)
 
 ## In CLion
 
