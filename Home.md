@@ -8,21 +8,23 @@ This document will show you how to start every exercise for this course.
 
 Before starting any project you must first fork it from GitHub. Go to the class [GitHub Repository](https://github.com/sbcc-cs140-fall2018) and find the repository for the assignment you are starting. There should also be a link to it on the Canvas page for each assignment.
 
-Follow the following sequence to fork the project and copy the URL for your forked version of the project to import into Eclipse:
+Follow this sequence to fork the project and copy the URL for your forked version of the project to import into CLion:
 
  <img src="https://www.dropbox.com/s/uezrecne119tlja/fork_assignment.png?dl=1" width="1002" height="289" />
  
-1. Click the **Fork** button to copy the assignment to your own personal repository.
+1. Click the **Fork** icon in the upper right to fork the assignment to your own personal repository.
 2. When asked "Where should we fork this repository?" select your profile.
 3. Click on the icon to the right to copy the link to your fork to the clipboard. This link will be used in the next step.
 
-### Import Project from GitHub into Eclipse
+### Import Project from GitHub into CLion
 
-To start a project in Eclipse you import it from Git. From Eclipse import the project in to your workspace by selecting the **File -> Import -> Git -> Projects from Git** and press "Next". Then click **Clone URI**. 
+![Welcome to CLion](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/welcome_to_clion.png)
 
-Next, you'll paste the URI from the provious step into the import dialog as shown below:
+To start a project in CLion you import it from GitHub. From the Clion welcome dialog, click "Check out from Version Control" and the select Git.
 
-<img src="https://www.dropbox.com/s/ud5ttr4trgv8h6l/SourceGitRepository.png?dl=1" width="525" height="671" />
+![Clone Repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/clone_repository.png)
+
+If you have not already logged into GitHub from this screen click on the logon button in the lower left and logon. Once you've logged on you can type in the name of the project, and CLion will auto-complete the repository name for you. You can also paste the URL from the steps above. Once you have selected the proper repository, click on the **Clone** button.
 
 Follow the following sequence to import the project from Git.
 
