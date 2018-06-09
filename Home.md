@@ -40,7 +40,7 @@ The error at the bottom `Error: Executable is not specified` is completely norma
 
 Again, the error message in the dialog is expected and normal. Be sure to select **Continue Anyway** to complete the process.
 
-If everything went as expected you should see:
+If everything went as expected you should see text like this in the **Build** tab at the bottom of CLion:
 
 ```bash
 /Applications/CLion.app/Contents/bin/cmake/bin/cmake --build /Users/allkni/xormasters/cs140-ex01-helloworld/cmake-build-debug --target submodule-init -- -j 2
