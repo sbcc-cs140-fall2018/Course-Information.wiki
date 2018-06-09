@@ -46,19 +46,19 @@ Next, CLion will ask if you would like to open CMakeLists.txt. You should see so
 
 Select **Yes**, and you should then see your project opened in CLion. If everything is correct it should look like this:
 
-![Your project in CLion](https://github.com/sbcc-cso140-fall2018/Course-Information/wiki/images/06_CLion_with_project.png)
+![Your project in CLion](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/06_CLion_with_project.png)
 
 Next, click on the triangle next to the assignment name (cs140-ex01-helloworld in the image above) to expand the project and see its contents.
 
-![Contents of new project](https://github.com/sbcc-cso140-fall2018/Course-Information/wiki/images/07_CLion_project_expanded.png)
+![Contents of new project](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/07_CLion_project_expanded.png)
 
 Finally, to complete the cloning process and start your work, run the `submodule-init | Debug` run configuration in the upper right of CLion. You will then see the following dialog:
 
-![submodule-init Dialog box](https://github.com/sbcc-cso140-fall2018/Course-Information/wiki/images/08_edit_configuration_dialog.png)
+![submodule-init Dialog box](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/08_edit_configuration_dialog.png)
 
 The error at the bottom `Error: Executable is not specified` is completely normal and expected. Press the **Run** button. Next you will see the following dialog box:
 
-![Change Configuration Settings](https://github.com/sbcc-cso140-fall2018/Course-Information/wiki/images/09_change_configuration_settings.png)
+![Change Configuration Settings](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/09_change_configuration_settings.png)
 
 Again, the error message in the dialog is expected and normal. Be sure to select **Continue Anyway** to complete the process.
 
