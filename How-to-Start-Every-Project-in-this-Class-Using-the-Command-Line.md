@@ -83,4 +83,4 @@ Don't worry about the errors toward the end. Those are normal, and will be ameli
 
 ### Opening the project in CLion
 
-Finally, from the CLion welcome screen click **Open** and then navigate to the directory where you cloned the project and click the **Open** button. You should then see the project. Follow the rest of the directions for the assignment to add the files to the project. Once you've added these files right-click on the top of the project and select **Reload CMake Project***.
+Finally, from the CLion welcome screen click **Open** and then navigate to the directory where you cloned the project and click the **Open** button. You should then see the project. Follow the rest of the directions for the assignment to add the files to the project. Once you've added these files right-click on the top of the project and select **Reload CMake Project**.
