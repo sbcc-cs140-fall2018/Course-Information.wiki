@@ -58,7 +58,7 @@ Finally, to complete the cloning process and start your work, run the `submodule
 
 The error at the bottom `Error: Executable is not specified` is completely normal and expected. Press the **Run** button. Next you will see the following dialog box:
 
-![Change Configuration Settings](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/09_change_configuration_settings.png)
+![Change Configuration Settings](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/09_change_configurtion_settings.png)
 
 Again, the error message in the dialog is expected and normal. Be sure to select **Continue Anyway** to complete the process.
 
