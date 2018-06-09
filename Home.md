@@ -28,37 +28,31 @@ To start a project in CLion you import it from GitHub. From the Clion welcome di
 
 If you have not already logged into GitHub from this screen click on the logon button in the lower left and logon. Once you've logged on you can type in the name of the project, and CLion will auto-complete the repository name for you. You can also paste the URL from the steps above. Once you have selected the proper repository, click on the **Clone** button.
 
-Follow the following sequence to import the project from Git.
+Next, CLion will ask if you would like to open CMakeLists.txt. You should see something like:
 
-1. Paste the URI from the previous step into "URI.
-2. Press "Next", and 
-3. Press "Next" again
-4. Press "Next" again
-5. Press "Next" again
+Select **Yes**, and you should then see your project opened in CLion. If everything is correct it should look like this:
 
-You should now be on the "Import Projects" dialog. It looks like the following:
+Next, click on the triangle next to the assignment name (cs140-ex01-helloworld in the image above) to expand the project and see its contents.
 
-<img src="https://www.dropbox.com/s/6i8nkv7z2ca7mwj/ImportProjects.png?dl=1" width="525" height="671" />
+Finally, to complete the cloning process and start your work, run the `submodule-init | Debug` run configuration in the upper right of CLion. You will then see the following dialog:
 
-Press "Finish", and that's it. 
+The error at the bottom `Error: Executable is not specified` is completely normal and expected. Press the **Run** button. Next you will see the following dialog box.
 
-###Add the Main Class
+Again, the error message in the dialog is expected and normal. Be sure to select **Continue Anyway** to complete the process.
 
-Then once the project is renamed open the project and add a Main.java source file by choosing **File -> New -> Class**. This is where you will write your test code for the objects you are creating to solve the programming problem. The class wizard looks like the following:
+If everything went as expected you should see:
 
-<img src="https://www.dropbox.com/s/doc1mz4zsftl9ng/NewJavaClass.png?dl=1" width="536" height="644" />
+```bash
+/Applications/CLion.app/Contents/bin/cmake/bin/cmake --build /Users/allkni/xormasters/cs140-ex01-helloworld/cmake-build-debug --target submodule-init -- -j 2
+Scanning dependencies of target submodule-init
+Submodule 'cs140' (https://github.com/sbcc-cs140-fall2018/cs140-support-lib.git) registered for path 'cs140'
+Submodule 'githooks' (https://github.com/sbcc-cs140-fall2018/githooks.git) registered for path 'githooks'
+Cloning into '/Users/allkni/xormasters/cs140-ex01-helloworld/cs140'...
+Cloning into '/Users/allkni/xormasters/cs140-ex01-helloworld/githooks'...
+Submodule path 'cs140': checked out '38203b65eb0e7c82a64d36666a8d1a66586ca1c2'
+Submodule path 'githooks': checked out 'e3465eb6fe388efce6c51e97287bcd30cc7eee4d'
+Built target submodule-init
+```
+This process may take a moment to complete, so be patient. When you see the text `Build target submodule-init` the process is complete and all the files necessary to complete the project are downloaded.
 
-Configure the class by following these steps:
-
-1. Enter the package name for the project. All packages in this course are in the package `edu.sbcc.cs105`
-2. Enter the class name. This class is called Main (Note the capital letter to denote a class).
-3. Check the box to generate a main method. This is where our program will start when we go to run it.
-4. Click finish to create the source file.
-
-### All Done
-
-You now have a project that is ready to be worked on.
-
-<img src="https://www.dropbox.com/s/tbzdmpjob7hjtj4/EX01-HelloWorld.png?dl=1" width="286" height="189" />
-
-You're ready! Now on to the fun!
+You're ready! Now on to the fun! Go back to your forked project page in GitHub and complete the instructions there to finish the assignment
