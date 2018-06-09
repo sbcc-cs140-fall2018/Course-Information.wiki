@@ -22,7 +22,7 @@ Follow this sequence to fork the project and copy the URL for your forked versio
 
 If all went well, your cloned repository should look like this:
 
-![Forked repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/04_clone_or_download.png)
+![Forked repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/03_forked_assignment.png)
 
 Notice in the upper left hand corner that under the name of your new, forked, repository you'll see `Forked from...` and the name of the original assignment repository.
 
