@@ -13,8 +13,18 @@ Follow this sequence to fork the project and copy the URL for your forked versio
 ![Assignment Page](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/01_assignment_page.png)
  
 1. Click the **Fork** icon in the upper right to fork the assignment to your own personal repository.
+
+![Fork to your repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/02_fork_assignment.png)
+ 
 2. When asked "Where should we fork this repository?" select your profile.
+
 3. Click on the icon to the right to copy the link to your fork to the clipboard. This link will be used in the next step.
+
+If all went well, your cloned repository should look like this:
+
+![Forked repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/04_clone_or_download.png)
+
+Notice in the upper left hand corner that under the name of your new, forked, repository you'll see `Forked from...` and the name of the original assignment repository.
 
 ### Import Project from GitHub into CLion
 
@@ -24,9 +34,9 @@ First, start the CLion IDE. If you have did not previously have a project open, 
 
 To start a project in CLion you import it from GitHub. From the Clion welcome dialog, click "Check out from Version Control" and the select Git.
 
-![Clone Repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/clone_repository.png)
-
 If you have not already logged into GitHub from this screen click on the logon button in the lower left and logon. Once you've logged on you can type in the name of the project, and CLion will auto-complete the repository name for you. You can also paste the URL from the steps above. Once you have selected the proper repository, click on the **Clone** button.
+
+![Clone your repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/04_clone_or_download.png)
 
 Next, CLion will ask if you would like to open CMakeLists.txt. You should see something like:
 
