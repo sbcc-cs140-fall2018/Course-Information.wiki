@@ -2,7 +2,7 @@
 
 ### Purpose of This Document
 
-This document will show you how to start every exercise for this course.
+This document will show you how to start every exercise or project for this course.
 
 ### Fork the Project on GitHub
 
@@ -17,6 +17,8 @@ Follow this sequence to fork the project and copy the URL for your forked versio
 3. Click on the icon to the right to copy the link to your fork to the clipboard. This link will be used in the next step.
 
 ### Import Project from GitHub into CLion
+
+First, start the CLion IDE. If you have did not previously have a project open, you will see the following dialog box.
 
 ![Welcome to CLion](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/welcome_to_clion.png)
 
