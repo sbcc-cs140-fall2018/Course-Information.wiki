@@ -12,13 +12,11 @@ Follow this sequence to fork the project and copy the URL for your forked versio
 
 ![Assignment Page](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/01_assignment_page.png)
  
-1. Click the **Fork** icon in the upper right to fork the assignment to your own personal repository.
+Click the **Fork** icon in the upper right to fork the assignment to your own personal repository.
 
 ![Fork to your repository](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/02_fork_assignment.png)
  
-2. When asked "Where should we fork this repository?" select your profile.
-
-3. Click on the icon to the right to copy the link to your fork to the clipboard. This link will be used in the next step.
+When asked "Where should we fork this repository?" select your profile.
 
 If all went well, your cloned repository should look like this:
 
