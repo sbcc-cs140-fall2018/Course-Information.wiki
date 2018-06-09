@@ -1,4 +1,5 @@
 1. [How To Start Every Project](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki)
-2. [Changing Your Remote URL](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/Changing-the-Remote-URL-of-your-Local-Repository)
-3. [Canvas](https://canvas.sbcc.edu)
-4. [GitMagic](http://www-cs-students.stanford.edu/~blynn/gitmagic/)
+2. [How To Start Every Project Using the Command Line](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/How-to-Start-Every-Project-in-this-Class-Using-the-Command-Line)
+3. [Changing Your Remote URL](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/Changing-the-Remote-URL-of-your-Local-Repository)
+4. [Canvas](https://canvas.sbcc.edu)
+5. [GitMagic](http://www-cs-students.stanford.edu/~blynn/gitmagic/)
