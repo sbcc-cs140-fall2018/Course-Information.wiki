@@ -10,7 +10,7 @@ Before starting any project you must first fork it from GitHub. Go to the class 
 
 Follow this sequence to fork the project and copy the URL for your forked version of the project to import into CLion:
 
- <img src="https://www.dropbox.com/s/uezrecne119tlja/fork_assignment.png?dl=1" width="1002" height="289" />
+![Assignment Page](https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/images/01_assignment_page.png)
  
 1. Click the **Fork** icon in the upper right to fork the assignment to your own personal repository.
 2. When asked "Where should we fork this repository?" select your profile.
