@@ -11,13 +11,13 @@ Here's the header. Copy it to every `.h`, `.cc` or `.cpp` file you create and tu
 ```cpp
 /**
  * CS 140 Object-Oriented Programming Using C++
- * CRN: [CHANGE THIS TO YOUR INFORMATION]
- * Assignment: HelloWorld
+ * CRN: [CHANGE THIS INFORMATION]
+ * Assignment: [CHANGE THIS INFORMATION]
  *
  * Statement of code ownership: I hereby state that I have written all of this
  * code and I have not copied this code from any other person or source.
  *
- * @author [CHANGE THIS TO YOUR INFORMATION]
+ * @author [CHANGE THIS INFORMATION]
  */
 ```
 
