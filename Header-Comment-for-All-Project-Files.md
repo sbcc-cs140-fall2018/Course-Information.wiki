@@ -1,12 +1,12 @@
 ## Every File Created and Turned-In Must Have this in the Header
 
-For every file, with either a .h, .cc or .cpp, must have the following header with your information changed. Failure to do so will result in point being deducted for each file that does not contain the header. 
+For every file, with either a `.h`, `.cc` or `.cpp`, must have the following header with your information changed. Failure to do so will result in point being deducted for each file that does not contain the header. 
 
 If you forget this header, don't panic, it's easy to fix. Just commit and push the new files with the changes. Your code will be recompiled and retested, but as long as it's before the deadline, there will be no point deductions
 
 ## The Header
 
-Here's the header. Copy it to every .h, .cc or .cpp file you create and turn in for this class.
+Here's the header. Copy it to every `.h`, `.cc` or `.cpp` file you create and turn in for this class.
 
 ```cpp
 /**
