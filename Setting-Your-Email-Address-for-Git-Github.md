@@ -3,7 +3,7 @@
 While pushing your code back to your forked repository, you might see the following error message:
 
 ```sh
-You need to set your user.email config properly in git. Please see https://github.com/sbcc-cs140-f2018
+You need to set your user.email config properly in git. Please see https://github.com/sbcc-cs140-fall2018/Course-Information/wiki/Setting-Your-Email-Address-for-Git-Github
 ```
 
 This is caused by your email address not being set for Git. You should have set this configuration valued during EX00-SetupAccounts, but if you move to a computer system that you have not used before, this configuration will need to be set again. Luckily, the solution is quite simple.
